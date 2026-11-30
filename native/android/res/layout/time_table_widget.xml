@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent" android:layout_height="match_parent"
+  android:orientation="vertical" android:padding="14dp"
+  android:background="@drawable/time_widget_background">
+  <TextView android:id="@+id/widget_brand" android:layout_width="wrap_content"
+    android:layout_height="wrap_content" android:text="✦ TIME"
+    android:textStyle="bold" android:textSize="13sp" android:textColor="#625DCE"/>
+  <TextView android:id="@+id/widget_date" android:layout_width="wrap_content"
+    android:layout_height="wrap_content" android:layout_marginTop="5dp"
+    android:text="오늘의 시간표" android:textSize="11sp" android:textColor="#85899B"/>
+  <TextView android:id="@+id/widget_schedule" android:layout_width="match_parent"
+    android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="9dp"
+    android:text="시간표를 불러오는 중…" android:textSize="13sp"
+    android:textColor="#272A3A" android:lineSpacingExtra="5dp"/>
+</LinearLayout>
