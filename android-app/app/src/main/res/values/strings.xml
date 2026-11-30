@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TIME 학생 플래너</string>
+    <string name="time_widget_description">TIME 오늘의 시간표 위젯</string>
+</resources>
